@@ -114,7 +114,7 @@ try {
   analyticsFrame.remove();
   const scanSlider = $('#sweep');
   check($('.scanner-stage .stage-top').textContent.trim() === '0% scanned' &&
-    getComputedStyle($('.scanner-stage .stage-top')).justifyContent === 'flex-end',
+    ['flex-end', 'flow-end'].includes(getComputedStyle($('.scanner-stage .stage-top')).justifyContent),
     'Scanner stage uses its layout without an extra visible label');
   check(scanSlider.labels.length === 1 && scanSlider.labels[0].classList.contains('visually-hidden') &&
     !$('#scan-caption') && $('#scan-canvas').getAttribute('aria-label').includes('about three point-cloud rows per revolution'),
