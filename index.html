@@ -239,10 +239,20 @@
       <div class="project-copy">
         <h3 id="codex-title" translate="no"><span class="visually-hidden">Codex Usage Status</span><span class="tech-heading-mount" data-tech-text="Codex Usage Status" aria-hidden="true">Codex Usage Status</span></h3>
         <p class="project-subtitle">Codex usage limits in the macOS menu bar.</p>
-        <p>I led product direction, interface iteration, and release validation for an independent continuation of <a id="codex-upstream" href="https://github.com/tollenceld/codex-usage-status">an open-source macOS app</a>. My work includes adaptive refreshing and clearer low-usage warnings.</p>
+        <p>I led product direction and interface iteration for an independent continuation of <a id="codex-upstream" href="https://github.com/tollenceld/codex-usage-status">an open-source macOS app</a>. Recent work adds safer reset use, purchased-credit visibility, and clearer badge layouts.</p>
         <dl class="project-facts"><div><dt>Focus</dt><dd>Interface & release iteration</dd></div><div><dt>Stage</dt><dd>Released</dd></div><div><dt>Platform</dt><dd>macOS</dd></div></dl>
         <a id="codex-github" class="project-link" href="https://github.com/TrevorLt/codex-usage-status">View on GitHub <span aria-hidden="true">↗</span></a>
-        <details id="contribution-details"><summary aria-controls="contribution-detail-content">My contribution</summary><div class="project-detail" id="contribution-detail-content"><p><strong>Adaptive refreshing:</strong> Activity-aware 30/60/120-second intervals balance timely readings with fewer unnecessary requests.</p><p><strong>User-centered interface:</strong> Native menu-bar contrast, targeted low-usage warnings, and clear data-freshness indicators keep status readable and unobtrusive.</p><p><strong>App delivery:</strong> Custom branding, Retina-ready installers, and launch-at-login support create a cohesive macOS app experience.</p><p>I led product direction, AI-assisted iteration, and release validation for this independent continuation of <a id="codex-upstream-detail" href="https://github.com/tollenceld/codex-usage-status">tollenceld/codex-usage-status</a>.</p><a id="codex-releases" href="https://github.com/TrevorLt/codex-usage-status/releases">Browse releases</a></div></details>
+        <details id="contribution-details">
+          <summary aria-controls="contribution-detail-content">My contribution</summary>
+          <div class="project-detail" id="contribution-detail-content">
+            <p><strong>Badge and quota clarity:</strong> Double Ring and Large Readout styles show 5-hour and weekly usage, red warnings below 20%, and purchased-credit balance when the 5-hour quota is exhausted. Quota changes animate smoothly; recent layout work refined spacing and three-digit alignment.</p>
+            <p><strong>Earned reset handling:</strong> An amber reminder marks resets expiring within 72 hours; the menu offers an action to use the earliest known reset, and About lists reset times beside the next-refresh countdown. Using a reset requires confirmation for a specific credit on the verified account. Uncertain retries reuse the same idempotency key, and green recovery appears only after fresh usage confirms the reset.</p>
+            <p><strong>Refresh and recovery:</strong> Activity-aware 30/60/120-second polling keeps a 30-second minimum between automatic requests and backs off to 300 seconds after failures. Sleep/wake and app-server recovery preserve the last good reading and mark stale data clearly.</p>
+            <p><strong>Native delivery:</strong> Launch at Login with more reliable architecture-aware startup and login-item recovery, plus arm64 and x86_64 DMG/ZIP packages. Expanded Node and native checks cover reset expiry and retries, credit formatting, badge rendering, app lifecycle, and packaging.</p>
+            <p>I led AI-assisted iteration and release validation for this independent continuation of <a id="codex-upstream-detail" href="https://github.com/tollenceld/codex-usage-status">tollenceld/codex-usage-status</a>.</p>
+            <a id="codex-releases" href="https://github.com/TrevorLt/codex-usage-status/releases">Browse releases</a>
+          </div>
+        </details>
       </div>
     </article>
   </section>
